@@ -1,3 +1,5 @@
+<img src="logo.png" width="220" alt="Frame Doctor logo">
+
 # Frame Doctor for Windows
 
 Measures what holds your FPS back while you play, explains it in plain words, and changes settings for you with undo.
